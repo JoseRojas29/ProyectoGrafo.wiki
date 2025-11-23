@@ -2,9 +2,9 @@ La arquitectura del proyecto se organiza en cuatro módulos principales, los cua
 
 <img width="669" height="246" alt="Diagrama de arquitectura drawio (2)" src="https://github.com/user-attachments/assets/0a613a97-85d6-4ba1-b26c-018d6dca002b" />
 
-# Descripción Detallada de los Módulos
+# Descripción detallada de los Módulos
 
-## Módulo de Datos
+## Módulo de datos
 
 El Módulo de Datos contiene todas las clases encargadas de representar internamente la información del árbol genealógico y del grafo geográfico. Aquí residen los modelos fundamentales del sistema, cuya función es almacenar, validar y estructurar los datos esenciales del proyecto. Entre sus componentes principales se encuentra MiembroFamilia, clase encargada de conservar la información personal del usuario. Además, se incluye el modelo ArbolGenealogico, encargado de gestionar la organización jerárquica del linaje familiar, y las clases NodoGrafo y GrafoUbicaciones, responsables de representar la red de ubicaciones, sus conexiones y las distancias entre miembros. Este módulo tiene como principales responsabilidades mantener relaciones familiares coherentes, representar correctamente posiciones geográficas, conservar la integridad estructural del grafo y funcionar como fuente confiable de información para los demás módulos.
 
