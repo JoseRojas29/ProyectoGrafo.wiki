@@ -2,3 +2,5 @@ El diagrama de clases del sistema representa la estructura fundamental del proye
 
 
 <img width="731" height="671" alt="Diagrama clases drawio" src="https://github.com/user-attachments/assets/6f7ee1fd-2caf-486f-8e6d-9596d2bd575f" />
+
+# Descripción detallada de las clases
