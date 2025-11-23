@@ -15,7 +15,7 @@ La clase también incluye funciones que apoyan la representación visual del ár
 
 ## MiembroFamilia
 
-MiembroFamilia es la clase central del modelo de datos y representa cada nodo del árbol genealógico. Encapsula toda la información personal relevante —nombre, cédula, fecha de nacimiento, edad, estado de vida, fotografía y coordenadas de residencia— además de las relaciones familiares directas: padre, madre, pareja, hijos y hermanos.
+MiembroFamilia es la clase central del modelo de datos y representa cada nodo del árbol genealógico. Encapsula toda la información personal relevante —nombre, cédula, fecha de nacimiento, edad, estado de vida, fotografía y coordenadas de residencia, además de las relaciones familiares directas: padre, madre, pareja, hijos y hermanos.
 
 La clase mantiene la estructura del grafo familiar mediante listas de adyacencia y referencias bidireccionales, garantizando que cada relación se almacene de forma coherente. Para ello, implementa métodos especializados como AsignarPadre, AsignarMadre, AsignarPareja, AsignarHijoComoPadre, AsignarHijoComoMadre y AsignarHermano, los cuales establecen vínculos validados y consistentes.
 
