@@ -1,5 +1,5 @@
 # Propósito del manual
-> > El presente manual tiene el propósito de explicar la manera correcta de utilizar la aplicación para construir y visualizar un árbol genealógico de forma clara y funcional. Además, está pensado para cualquier persona que abra el programa por primera vez y quiera entender qué hace cada parte, cómo ingresar datos correctamente, y cómo navegar entre las distintas ventanas.
+El presente manual tiene el propósito de explicar la manera correcta de utilizar la aplicación para construir y visualizar un árbol genealógico de forma clara y funcional. Además, está pensado para cualquier persona que abra el programa por primera vez y quiera entender qué hace cada parte, cómo ingresar datos correctamente, y cómo navegar entre las distintas ventanas.
 
 # Menú principal — Estructura General
 <img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/ff49f5af-3187-4b12-895f-56321bddf9e3" />
@@ -52,7 +52,51 @@ En el caso de las relaciones entre padres e hijos no se deja que el padre tenga 
 
 <img width="406" height="120" alt="image" src="https://github.com/user-attachments/assets/bc7bd454-eea8-443c-b581-8063653134e2" />
 Ruta de fotografía, al cliquear el botón se abrirá el explorador de archivos para que seleccione una foto del miembro.
+En el cuadro de la derecha se puede ver la foto seleccionada.
 
 Si alguno de estos campos no se llena o no cumple lo especificado anteriormente un error saltará y la aplicación no permitirá agregar al nuevo miembro.
 Además, al dejar el cursor sobre estos campos el usuario podrá encontrar ayudas del formato requerido para llenar los datos.
 
+## Botones de acción — Qué hacen y qué errores pueden dar
+<img width="521" height="298" alt="image" src="https://github.com/user-attachments/assets/48501801-781b-42ee-b028-b28ba1d6d015" />
+
+Deseleccionar: Este botón sirve para que el usuario pueda dejar de seleccionar un miembro en caso de que no se le deseleccione al hacer clic en otro lugar del lienzo. 
+
+<img width="1436" height="492" alt="image" src="https://github.com/user-attachments/assets/41e4a3a8-4681-46ff-b027-bce0a4fd3890" />
+Crear árbol: Es el botón que crea un nuevo árbol, esta es la opción que se debe marcar para ingresar el primer miembro del árbol, además, al darle clic se verá una ventana de confirmación, la cual advierte al usuario de que si decide continuar, todos los datos creados hasta el momento se perderán.
+
+<img width="1425" height="258" alt="image" src="https://github.com/user-attachments/assets/d5925e5d-058e-45dd-8c07-cfadf171a6b8" />
+Agregar respecto al seleccionado: Agrega un nuevo miembro en el árbol. Si los datos están incompletos o inválidos, aparece una ventana de error explicando en dónde está el error.
+
+Eliminar seleccionado: Se elimina del árbol al miembro seleccionado.
+
+Mapa y Estadísticas abren nuevas ventanas, las cuales se explicarán más adelante.
+
+### Canvas — Cómo se forma el árbol
+<img width="779" height="496" alt="image" src="https://github.com/user-attachments/assets/6724f499-7875-4c23-9e7e-36fa190f2c10" />
+
+Cada miembro aparece como un nodo con su nombre completo.
+Las relaciones se dibujan automáticamente:
+Parejas: línea horizontal entre ambos.
+Padres e hijos: línea vertical desde el centro de la pareja hasta sus hijos.
+Hermanos: líneas desde el centro del borde superior.
+El canvas tiene scroll para moverse si el árbol se expande.
+
+### Otras ventanas importantes
+<img width="1429" height="735" alt="image" src="https://github.com/user-attachments/assets/63262608-2f17-48d5-b40f-1463245b2f75" />
+
+Ventana del mapa
+Muestra un mapa de Costa Rica en donde aparecen las fotos de los miembros según las coordenadas ingresadas.
+
+<img width="470" height="346" alt="image" src="https://github.com/user-attachments/assets/141aa88e-b338-4645-b6cd-24c490fc65b6" />
+Al colocar el cursor sobre una foto, se muestra la información de esa persona.
+
+Ventana de estadísticas
+<img width="1421" height="736" alt="image" src="https://github.com/user-attachments/assets/1e29006a-c1ae-4be6-ace5-0b94bd9e2036" />
+
+Calcula y muestra:
+Quién vive más lejos.
+Quién vive más cerca.
+Distancia promedio entre todos los miembros.
+
+No modifica el árbol, solo muestra datos informativos.
