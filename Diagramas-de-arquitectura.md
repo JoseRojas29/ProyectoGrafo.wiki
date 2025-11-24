@@ -1,7 +1,13 @@
 La arquitectura del proyecto se organiza en cuatro módulos principales, los cuales representan la división lógica entre los datos, lógica, interfaz y pruebas. Esta separación permite mantener un sistema escalable y alineado con los principios de diseño orientado a objetos.
 
+
 <img width="441" height="481" alt="Diagrama de arquitectura drawio (3)" src="https://github.com/user-attachments/assets/bc1c41a0-d6b3-43c5-b4fa-8eaefe900a49" />
 
+## Flujo de trabajo
+
+El flujo principal de la aplicación inicia con la carga de la clase App, la cual es responsable de inicializar el entorno gráfico y ejecutar la ventana principal del sistema. Una vez abierta MainWindow, el usuario ingresa los datos correspondientes a un nuevo familiar y selecciona la relación que este tendrá con un miembro previamente registrado. Con esta información, la ventana principal crea una instancia de la clase MiembroFamilia y la envía al módulo de lógica para su procesamiento. ArbolGenealogicoService interviene y se encarga de establecer automáticamente todas las relaciones familiares correspondientes, asegurando que la información del árbol genealógico se mantenga coherente y consistente. Después de actualizar las relaciones, el servicio genera la estructura del árbol mediante la matriz relacional y ejecuta el método CalcularLayoutCompleto, responsable de asignar posiciones lógicas a cada familiar según su nivel generacional.
+
+Una vez calculadas estas posiciones, MainWindow utiliza dicha información para redibujar visualmente el árbol sobre el lienzo, generando los nodos y trazando las líneas que representan las relaciones familiares. De esta manera, cada interacción del usuario provoca un ciclo completo de ingreso, procesamiento, validación y actualización gráfica del árbol genealógico, garantizando que la información se mantenga actualizada y correctamente representada en tiempo real.
 
 # Descripción detallada de los Módulos
 
@@ -24,6 +30,7 @@ Contiene todas las ventanas y elementos visuales con los que interactúa el usua
 La interfaz incluye ventanas auxiliares como ErroresWindow, usada para mostrar mensajes informativos o de validación, y ConfirmacionWindow, empleada para acciones críticas que requieren aprobación del usuario. En conjunto, este módulo traduce las acciones del usuario en solicitudes hacia la lógica del sistema y presenta los resultados de forma visual.
 
 ## Módulo de Pruebas Unitarias
+
 Se encarga de verificar el correcto funcionamiento de los elementos más importantes del sistema. Aquí se implementan pruebas destinadas a asegurar que la lógica del proyecto opere de manera estable y sin errores. Estas pruebas comprueban la creación correcta de miembros, el cálculo adecuado de edades, la inserción coherente dentro del árbol genealógico, la validación precisa de relaciones familiares, el funcionamiento apropiado del grafo y la exactitud de las distancias calculadas entre nodos. También se validan las estadísticas generadas por el sistema. La presencia de este módulo permite detectar errores antes de cualquier integración, garantizando la calidad del software y la confiabilidad de los resultados que se presentan al usuario.
 
 
