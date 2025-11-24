@@ -16,7 +16,7 @@ Derecha:
 * Este comienza vacío y se va llenando conforme se agregan miembros y relaciones.
 * Tiene scroll horizontal y vertical para moverse si el árbol crece mucho.
 
-## Datos de entrada — Qué llenar y cómo
+# Datos de entrada — Qué llenar y cómo
 Para agregar un miembro, el usuario debe completar los siguientes campos:
 
 <img width="532" height="96" alt="image" src="https://github.com/user-attachments/assets/cf641225-97cc-4ab0-9c4c-a862f29e2cc9" />
@@ -72,7 +72,7 @@ En el cuadro de la derecha se puede ver la foto seleccionada.
 Si alguno de estos campos no se llena o no cumple lo especificado anteriormente un error saltará y la aplicación no permitirá agregar al nuevo miembro.
 Además, al dejar el cursor sobre estos campos el usuario podrá encontrar ayudas del formato requerido para llenar los datos.
 
-## Botones de acción — Qué hacen y qué errores pueden dar
+# Botones de acción — Qué hacen y qué errores pueden dar
 <img width="521" height="298" alt="image" src="https://github.com/user-attachments/assets/48501801-781b-42ee-b028-b28ba1d6d015" />
 
 Deseleccionar: Este botón sirve para que el usuario pueda dejar de seleccionar un miembro en caso de que no se le deseleccione al hacer clic en otro lugar del lienzo. 
@@ -89,7 +89,7 @@ Eliminar seleccionado: Se elimina del árbol al miembro seleccionado.
 
 Mapa y Estadísticas abren nuevas ventanas, las cuales se explicarán más adelante.
 
-### Canvas — Cómo se forma el árbol
+# Canvas — Cómo se forma el árbol
 <img width="779" height="496" alt="image" src="https://github.com/user-attachments/assets/6724f499-7875-4c23-9e7e-36fa190f2c10" />
 
 Cada miembro aparece como un nodo con su nombre completo.
@@ -102,10 +102,10 @@ Las relaciones se dibujan automáticamente:
 
 El canvas tiene scroll para moverse si el árbol se expande.
 
-### Otras ventanas importantes
+# Otras ventanas importantes
 <img width="1429" height="735" alt="image" src="https://github.com/user-attachments/assets/63262608-2f17-48d5-b40f-1463245b2f75" />
 
-Ventana del mapa
+## Ventana del mapa
 
 Muestra un mapa de Costa Rica en donde aparecen las fotos de los miembros según las coordenadas ingresadas.
 
@@ -113,7 +113,7 @@ Muestra un mapa de Costa Rica en donde aparecen las fotos de los miembros según
 
 Al colocar el cursor sobre una foto, se muestra la información de esa persona.
 
-Ventana de estadísticas
+## Ventana de estadísticas
 <img width="1421" height="736" alt="image" src="https://github.com/user-attachments/assets/1e29006a-c1ae-4be6-ace5-0b94bd9e2036" />
 
 Calcula y muestra:
