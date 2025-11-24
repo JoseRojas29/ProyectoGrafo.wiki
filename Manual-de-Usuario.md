@@ -5,6 +5,7 @@ El presente manual tiene el propósito de explicar la manera correcta de utiliza
 <img width="1919" height="1078" alt="image" src="https://github.com/user-attachments/assets/ff49f5af-3187-4b12-895f-56321bddf9e3" />
 
 Al abrir la aplicación, la ventana principal está dividida en dos partes:
+
 Izquierda:
 * Panel con todos los campos de entrada (nombre, cédula, edad, etc.).
 * Botones de acción como “Agregar miembro”, “Crear pareja”, “Asignar padres”, etc.
@@ -70,9 +71,11 @@ Además, al dejar el cursor sobre estos campos el usuario podrá encontrar ayuda
 Deseleccionar: Este botón sirve para que el usuario pueda dejar de seleccionar un miembro en caso de que no se le deseleccione al hacer clic en otro lugar del lienzo. 
 
 <img width="1436" height="492" alt="image" src="https://github.com/user-attachments/assets/41e4a3a8-4681-46ff-b027-bce0a4fd3890" />
+
 Crear árbol: Es el botón que crea un nuevo árbol, esta es la opción que se debe marcar para ingresar el primer miembro del árbol, además, al darle clic se verá una ventana de confirmación, la cual advierte al usuario de que si decide continuar, todos los datos creados hasta el momento se perderán.
 
 <img width="1425" height="258" alt="image" src="https://github.com/user-attachments/assets/d5925e5d-058e-45dd-8c07-cfadf171a6b8" />
+
 Agregar respecto al seleccionado: Agrega un nuevo miembro en el árbol. Si los datos están incompletos o inválidos, aparece una ventana de error explicando en dónde está el error.
 
 Eliminar seleccionado: Se elimina del árbol al miembro seleccionado.
@@ -96,6 +99,7 @@ Ventana del mapa
 Muestra un mapa de Costa Rica en donde aparecen las fotos de los miembros según las coordenadas ingresadas.
 
 <img width="470" height="346" alt="image" src="https://github.com/user-attachments/assets/141aa88e-b338-4645-b6cd-24c490fc65b6" />
+
 Al colocar el cursor sobre una foto, se muestra la información de esa persona.
 
 Ventana de estadísticas
