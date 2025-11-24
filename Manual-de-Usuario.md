@@ -19,26 +19,32 @@ Derecha:
 Para agregar un miembro, el usuario debe completar los siguientes campos:
 
 <img width="532" height="96" alt="image" src="https://github.com/user-attachments/assets/cf641225-97cc-4ab0-9c4c-a862f29e2cc9" />
+
 Debe ingresar su nombre completo
 
 <img width="521" height="93" alt="image" src="https://github.com/user-attachments/assets/3f7845cc-f9d2-4b8f-a9a1-0abd0d6b08a8" />
+
 La aplicación solo recibe cédulas nacionales, es decir, completamente numéricas, además no se generan problemas si el usuario la escribe con espacios o con guiones.
 
 <img width="525" height="91" alt="image" src="https://github.com/user-attachments/assets/9731723a-f915-4a34-9361-16a05ae55000" />
+
 Fecha de nacimiento con el siguiente formato: día/mes/año.
 Las fechas no pueden ser fechas futuras.
 
 <img width="529" height="99" alt="image" src="https://github.com/user-attachments/assets/d34d6962-5f94-48f4-8b48-1036eea7c91a" />
+
 Las coordenadas de residencia son dos números enteros que deben estar dentro de los rangos siguientes:
 Latitud válida: entre 8.0 y 11.5.
 Longitud válida: entre -86.0 y -82.0.
 No llevan paréntesis, se escriben únicamente los dos números separados por una coma.
 
 <img width="523" height="99" alt="image" src="https://github.com/user-attachments/assets/bd434a3e-5c10-4703-8cbb-805205b0516e" />
+
 El recuadro se debe seleccionar (cliqueándolo) en caso de que el miembro que se quiera agregar haya fallecido, sí el cuadro es seleccionado se habilita el campo de la derecha donde se debe escribir la edad que tenía la persona al fallecer.
 En caso de que la persona esté viva no es necesario digitar la edad pues la aplicación la calcula.
 
 <img width="521" height="298" alt="image" src="https://github.com/user-attachments/assets/ead890d8-3465-4196-8f1f-3f3c6bbd9259" />
+
 Debe elegir la relación existente entre el miembro seleccionado en el lienzo (el miembro el cual cliqueó para agregarle un nuevo miembro con una relación de primer grado [las especificadas en las opciones disponibles]) y el nuevo. 
 Padre: Nuevo es el padre del seleccionado.
 Madre: Nuevo es la madre del seleccionado.
@@ -51,6 +57,7 @@ Cada persona puede tener solo un padre, una madre y una pareja, pero puede tener
 En el caso de las relaciones entre padres e hijos no se deja que el padre tenga fecha de nacimiento menor al hijo ni viceversa.
 
 <img width="406" height="120" alt="image" src="https://github.com/user-attachments/assets/bc7bd454-eea8-443c-b581-8063653134e2" />
+
 Ruta de fotografía, al cliquear el botón se abrirá el explorador de archivos para que seleccione una foto del miembro.
 En el cuadro de la derecha se puede ver la foto seleccionada.
 
