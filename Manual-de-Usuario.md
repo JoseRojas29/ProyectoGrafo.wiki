@@ -1,1 +1,2 @@
-Pasos a considerar
+# Propósito del manual
+Este manual explica cómo usar la aplicación para construir y visualizar árboles genealógicos de forma clara y funcional. Está pensado para cualquier persona que abra el programa por primera vez y quiera entender qué hace cada parte, cómo ingresar datos correctamente, y cómo navegar entre las distintas ventanas.
